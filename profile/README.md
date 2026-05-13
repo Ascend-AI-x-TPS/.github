@@ -213,7 +213,7 @@ Para construir ecosistemas empresariales preparados para el futuro.
 
 <div align="center">
 
-## 🔗 https://ascendaiconsulting.com
+## 🔗 https://ascendai-consultancy.com/
 
 </div>
 
@@ -223,16 +223,16 @@ Para construir ecosistemas empresariales preparados para el futuro.
 
 ```yaml
 Empresa: AscendAI Consulting
-Email: erik@ascendAIConsulting.com
-Teléfono: +1 (424) 285-3000
-Ubicación: Chicago, Illinois, USA
+Email: contact@ascendai-consultancy.com
+Teléfono: +52 1 55 1907 1789
+Ubicación: Mexico, CDMX
 ```
 
 ---
 
 <div align="center">
 
-# 🚀 ASCEND WITH AI
+# 🚀 ASCEND AI & TecnoProjects Security
 
 ### Inteligencia Artificial aplicada al crecimiento empresarial.
 
